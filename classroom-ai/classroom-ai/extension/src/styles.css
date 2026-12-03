@@ -1,0 +1,23 @@
+:root{--bg:#fff;--fg:#1f2937;--mut:#6b7280;--bd:#e5e7eb;--pri:#2563eb;--card:#f9fafb;--err:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#111827;--fg:#f3f4f6;--mut:#9ca3af;--bd:#374151;--pri:#3b82f6;--card:#1f2937;--err:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;width:420px;min-height:200px;max-height:600px;background:var(--bg);color:var(--fg);font:13px/1.45 system-ui,sans-serif}
+.app{padding:12px;display:flex;flex-direction:column;gap:8px}
+header{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:16px;margin:0}h2{font-size:13px;margin:8px 0 0}h3{font-size:14px;margin:2px 0}
+button,select,input:not([type=checkbox]){font:inherit;border:1px solid var(--bd);border-radius:6px;padding:5px 9px;background:var(--bg);color:var(--fg)}
+button{background:var(--pri);color:#fff;border-color:var(--pri);cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+button.ghost{background:transparent;color:var(--fg);border-color:var(--bd)}
+button.danger{background:transparent;color:var(--err);border-color:var(--err)}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav button{background:transparent;color:var(--mut);border-color:var(--bd);padding:3px 8px}
+nav button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+article{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:5px}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:12px;justify-content:space-between}
+.meta select{padding:1px 4px;font-size:12px}
+.badge{padding:1px 8px;border-radius:99px;background:var(--bd);color:var(--fg)}
+.s-novo{background:#dbeafe;color:#1e40af}.s-revisao{background:#fef3c7;color:#92400e}.s-entregue{background:#d1fae5;color:#065f46}
+.sum p{margin:2px 0}.sum ul{margin:4px 0;padding-left:18px}
+.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+label{display:flex;flex-direction:column;gap:3px}label.row{flex-direction:row;align-items:center;gap:6px}
+.muted,.empty{color:var(--mut)}.err{color:var(--err);margin:0}small{color:var(--mut)}
